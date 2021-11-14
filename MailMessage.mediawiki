@@ -2,8 +2,12 @@ Namespace: '''AE.Net.Mail'''
 
 The class name might come in conflict '''System.Net.Mail.MailMessage'''
 ==Public API==
+===UID===
+The UID, which can be used as the message reference in the client class calls.
+It's assigned by the protocol.
 ===MessageID===
-The message ID, which can be used as the message reference in the client class calls
+Message ID comes from the mime-header "Message-ID". It should NOT be used for the mail client class calls.
+It could be however used to recognize the same message, IF different protocols are used to access the same message.
 ===Subject===
 The subject (title) of the email
 ===Addresses===
