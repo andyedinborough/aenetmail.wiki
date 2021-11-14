@@ -6,5 +6,7 @@ The front mail client classes to be used are [[ImapClient]] and [[Pop3Client]] c
 ==Connecting==
 * The connection information could be either passed as constructor parameter. (In which case the connection will be attempted at the time of constructor)
 * The connection can be initiated by calling Connect() method (declared at TextClient)
+==Message Parsing==
+The backbone of the emails (or rather internet messaging) is parsing of the mime-text. You might find the actual implementation of mime-structure parsing at '''MailMessage.cs''' ParseMime() method. 
 ==Exceptions==
 Any method can throw '''Exception''' class. See [[Errors and Exceptions|here]]
