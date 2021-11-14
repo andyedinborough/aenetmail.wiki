@@ -19,6 +19,8 @@ if headersonly is specified to true, the following properties of [[MailMessage]]
 * Body
 * Attachments
 * AlternateViews
+
+The message received is automatically marked as "seen" on the server side. (for control of this behavior you need to refer to the underlying mail class implementation)
 ===GetMessageCount===
 Returns the number of the of available messages from the default (current/selected) mail box (directory/folder). 
 ImapClient class provides an additional method with the ability to specify the exact mail box desired.
