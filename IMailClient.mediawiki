@@ -8,11 +8,12 @@ Namespace: '''AE.Net.Mail'''
 ===DeleteMessage===
 ===Disconnect===
 ===GetMessage===
-Returns a single [[MailMessage]] class by either (zero-based) index.
+Returns a single [[MailMessage]] class by either (zero-based) index. (Index should not be greater or equal to the number returned by '''GetMessageCount''')
  MailMessage GetMessage(int index, bool headersonly = false);
 or by message ID.
  MailMessage GetMessage(string uid, bool headersonly = false);
-'''headersonly''' parameter returns only the header information and doesn't attempt to download the body or body parts (attachments) of the email.
+* '''headersonly''' parameter returns only the header information and doesn't attempt to download the body or body parts (attachments) of the email.
+For more sophisticated access (i.e. retrieving messages in a batch, use the actual protocol implementation class)
 ===GetMessageCount===
 Returns the number of the of available messages from the default (current/selected) mail box (directory/folder). 
 ImapClient class provides an additional method with the ability to specify the exact mail box desired.
