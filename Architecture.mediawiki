@@ -9,4 +9,6 @@ The front mail client classes to be used are [[ImapClient]] and [[Pop3Client]] c
 ==Message Parsing==
 The backbone of the emails (or rather internet messaging) is parsing of the mime-text. You might find the actual implementation of mime-structure parsing at '''MailMessage.cs''' ParseMime() method. Any received (Loaded) message is parsed into parts immediately and  can be later be "Saved" and "Loaded" from some other storage.
 ==Exceptions==
-Any method can throw '''Exception''' class. See [[Errors and Exceptions|here]]
+Any method of [[ImapClient]] or [[Pop3Client]] can thrown an exception.
+
+The most common cases are when the email server responses with an error to a request sent. Such responses would be thrown as '''Exception''' (or a specific '''ImapClientException'''. '''Pop3Client''' doesn't have a specific exception class).
