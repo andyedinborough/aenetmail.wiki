@@ -17,5 +17,3 @@ The following properties of '''MailAddress''' are used to identify
 All of them are based on '''MailAddress''' class.
 
 It is safe to assume that these properties ALWAYS exist and doesn't need to be checked for '''null''' value. However, it's also possible that any collection might not contain ANY values.
-==MailAddress==
-The class that's used to specify the email address 
