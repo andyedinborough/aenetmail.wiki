@@ -8,12 +8,12 @@ The message ID, which can be used as the message reference in the client class c
 The subject (title) of the email
 ===Addresses===
 The following properties of '''MailAddress''' are used to identify
-* To - the collection of recipients addresses
-* Sender - the sender of the message
-* From - the displayed from line. (could be different than Sender)
-* ReplyTo - reply to address that should be used when message is "Replied" in the client
-* Cc - the collection of carbon-copy address 
-* Bcc - the collection of blind-carbon-copy address 
+* '''To''' - the collection of recipients addresses
+* '''Sender''' - the sender of the message
+* '''From''' - the displayed from line. (could be different than Sender)
+* '''ReplyTo''' - reply to address that should be used when message is "Replied" in the client
+* '''Cc''' - the collection of carbon-copy address 
+* '''Bcc''' - the collection of blind-carbon-copy address 
 All of them are based on '''MailAddress''' class.
 
 It is safe to assume that these properties ALWAYS exist and doesn't need to be checked for '''null''' value. However, it's also possible that any collection might not contain ANY values.
