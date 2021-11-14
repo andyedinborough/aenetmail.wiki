@@ -1,5 +1,5 @@
 '''IMailClient''' is the based email client interface used to Get and Delete messages.
-Both [[Pop3Client]] and [[ImapClient]] implement the interface
+Both [[Pop3Client]] and [[ImapClient]] implement the interface. The most common and basic functionality is implemented by the interface, for the tasks supported by a particular email client protocol you need to use the actual protocol class.
 
 Namespace: '''AE.Net.Mail'''
 
@@ -9,4 +9,5 @@ Namespace: '''AE.Net.Mail'''
 ==Disconnect==
 ==GetMessage==
 ==GetMessageCount==
-Returns the number of the of available messages
+Returns the number of the of available messages from the default mail box (directory/folder). 
+ImapClient class provides an additional method with the ability to specify the exact mail box desired.
