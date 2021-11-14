@@ -14,6 +14,11 @@ or by message ID.
  MailMessage GetMessage(string uid, bool headersonly = false);
 * '''headersonly''' parameter returns only the header information and doesn't attempt to download the body or body parts (attachments) of the email.
 For more sophisticated access (i.e. retrieving messages in a batch, use the actual protocol implementation class)
+
+if headersonly is specified to true, the following properties of [[MailMessage]] will not be populated:
+* Body
+* Attachments
+* AlternateViews
 ===GetMessageCount===
 Returns the number of the of available messages from the default (current/selected) mail box (directory/folder). 
 ImapClient class provides an additional method with the ability to specify the exact mail box desired.
