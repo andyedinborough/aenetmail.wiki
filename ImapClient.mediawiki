@@ -1,3 +1,4 @@
+The class implements IMAP client protocol communication.
 ==Public API==
 ===SelectMailbox===
  Mailbox SelectMailbox(string mailboxName)
