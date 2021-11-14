@@ -7,3 +7,4 @@ Both [[Pop3Client]] and [[ImapClient]] implement the interface
 ==Disconnect==
 ==GetMessage==
 ==GetMessageCount==
+Returns the number of the of available messages
