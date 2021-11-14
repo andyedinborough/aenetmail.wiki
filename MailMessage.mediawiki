@@ -5,6 +5,8 @@ The class name might come in conflict '''System.Net.Mail.MailMessage'''
 ===UID===
 The UID, which can be used as the message reference in the client class calls.
 It's assigned by the protocol.
+
+for Imap UID would be unique for the mailbox. But two different mailboxes can have the same UID. If the message is moved from one mailbox to another UID would be changed.
 ===MessageID===
 Message ID comes from the mime-header "Message-ID". It should NOT be used for the mail client class calls.
 It could be however used to recognize the same message, IF different protocols are used to access the same message.
