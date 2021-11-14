@@ -20,7 +20,9 @@ It is safe to assume that these properties ALWAYS exist and doesn't need to be c
 ===Body===
 ''The property is not populated, if the message was received with '''headersonly''' flag set to true.''
 
-The textual representation of the body. The body DOES NOT contain the entire raw message. Instead the raw body is being parsed into separate either '''Attachments''' or '''AlternativeView''' collections. 
+The textual representation of the body. 
+
+The body DOES NOT contain the entire raw message. Instead the raw body is being parsed into separate either '''Attachments''' or '''AlternativeView''' collections. The body would either include the "body" section or the first entry in "multipart/alternative" section of the email.
 ===AlternateViews===
 ''The property is not populated, if the message was received with '''headersonly''' flag set to true.''
 
