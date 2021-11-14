@@ -14,4 +14,6 @@ In order to have the encoding available, it should be:
  {
    .. 
    Encoding.RegisterProvider(CodePagesEncodingProvider.Instance);
+   ...
+   ImapClient cl = new ImapClient(); // will no longer throw. System.NotSupportedException: No data is available for encoding 1252
 
