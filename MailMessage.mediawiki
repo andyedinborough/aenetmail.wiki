@@ -17,3 +17,16 @@ The following properties of [https://docs.microsoft.com/en-us/dotnet/api/system.
 All of them are based on [https://docs.microsoft.com/en-us/dotnet/api/system.net.mail.mailaddress MailAddress] class.
 
 It is safe to assume that these properties ALWAYS exist and doesn't need to be checked for '''null''' value. However, it's also possible that any collection might not contain ANY values.
+===Body===
+''The property is not populated, if the message was received with '''headersonly''' flag set to true.''
+
+The textual representation of the body.
+===AlternateViews===
+''The property is not populated, if the message was received with '''headersonly''' flag set to true.''
+
+The collection of attachments that were marked as "AlternativeView". Such attachments contain the same message as the body of the email, but are used for a different representation. The typical use is to provide email in TEXT and HTML formats.
+'''AlternateViewCollection''' class, provides two convenience methods GetHtmlView() and GetTextView(). Both return an alternative-view attachement with mime type "text/html" and "text/plain" respectively.
+===Attachments===
+''The property is not populated, if the message was received with '''headersonly''' flag set to true.''
+
+The collection of attachments that were not marked as an "AlternativeView", and are treated as (a file) attachments email
