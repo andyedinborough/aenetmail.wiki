@@ -1,6 +1,8 @@
 '''IMailClient''' is the based email client interface used to Get and Delete messages.
 Both [[Pop3Client]] and [[ImapClient]] implement the interface
 
+Namespace: '''AE.Net.Mail'''
+
 ==EventHandler<WarningEventArgs> Warning==
 
 ==DeleteMessage==
