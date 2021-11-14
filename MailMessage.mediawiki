@@ -1,0 +1,3 @@
+Namespace: '''AE.Net.Mail'''
+
+The class name might come in conflict '''System.Net.Mail.MailMessage'''
