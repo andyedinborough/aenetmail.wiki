@@ -1,0 +1,7 @@
+==GetMessageCount==
+There are two methods implemented provided:
+ int GetMessageCount()  
+The method retrieves the number of email in the selected mailbox. The method is part of [[IMailClient]] interface.
+ int GetMessageCount(string mailbox)
+The method retrieves the number of email in the mailbox specified by name.
+  
