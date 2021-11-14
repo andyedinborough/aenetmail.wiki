@@ -1,7 +1,8 @@
-==SelectMailbox==
+==Public API==
+===SelectMailbox===
  Mailbox SelectMailbox(string mailboxName)
 The method changes the current mailbox (directory/folder) selected. This affects the methods that depend on the the "current" mailbox selection. (i.e. GetMessageCount)
-==GetMessageCount==
+===GetMessageCount===
 There are two methods implemented provided:
  int GetMessageCount()  
 The method retrieves the number of email in the selected mailbox. (if none selected, attempts to read "INBOX") The method is part of [[IMailClient]] interface.
