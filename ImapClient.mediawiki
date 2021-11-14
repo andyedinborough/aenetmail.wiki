@@ -1,3 +1,6 @@
+==SelectMailbox==
+ Mailbox SelectMailbox(string mailboxName)
+The method changes the current mailbox (directory/folder) selected. This affects the methods that depend on the the "current" mailbox selection. (i.e. GetMessageCount)
 ==GetMessageCount==
 There are two methods implemented provided:
  int GetMessageCount()  
