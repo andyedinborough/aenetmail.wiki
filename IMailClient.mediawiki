@@ -2,12 +2,12 @@
 Both [[Pop3Client]] and [[ImapClient]] implement the interface. The most common and basic functionality is implemented by the interface, for the tasks supported by a particular email client protocol you need to use the actual protocol class.
 
 Namespace: '''AE.Net.Mail'''
+==Public API==
+===EventHandler<WarningEventArgs> Warning===
 
-==EventHandler<WarningEventArgs> Warning==
-
-==DeleteMessage==
-==Disconnect==
-==GetMessage==
-==GetMessageCount==
-Returns the number of the of available messages from the default mail box (directory/folder). 
+===DeleteMessage===
+===Disconnect===
+===GetMessage===
+===GetMessageCount===
+Returns the number of the of available messages from the default (current/selected) mail box (directory/folder). 
 ImapClient class provides an additional method with the ability to specify the exact mail box desired.
